@@ -73,7 +73,7 @@
  
  /*mainheader*/
  #mainheader {
-    background: url(/assets/img/img-perfil-3.jpg);
+    background: url(../img/img-perfil-3.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: left center;
