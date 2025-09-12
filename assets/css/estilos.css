@@ -1,0 +1,197 @@
+* {
+    margin: o;
+    padding: 0;
+    box-sizing: border-box;
+}
+ html, body {
+    font-family: lato, sans-serif;
+    line-height: 1.5;
+ }
+
+ h2 {
+    font-size: 25px;
+    font-weight: 400;
+ }
+
+ h4 {
+    font-size: 13px;
+    font-weight: 400;
+ }
+
+ h2,
+ h4 {
+    margin-bottom: 10px;
+ }
+ ul {
+    list-style: none;
+ }
+
+ img{
+    max-width: 100%;
+ }
+ p {
+    font-size: 1 rem;
+    margin: 10px 0;
+ }
+
+ a {
+    text-decoration: none;
+ }
+
+ .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 30px;
+ }
+
+ .large {
+    font-size: 20px;
+ }
+ .small {
+    font-size: 12px;
+ }
+ .btn {
+    display: inline-block;
+    font-size: 15px;
+    text-transform: uppercase;
+    padding: 8px 30px;
+    cursor: pointer;
+    border-radius: 10px;
+    
+ }
+ .btn-light {
+    background: rgba(7, 161, 7, 0.456);
+    border:  1px solid skyblue;
+    color: black;
+    display: block;
+    margin: 0 auto;
+ }
+ .btn-light:hover {
+    background: #fff;
+    border: 1px solid skyblue;
+ }
+ 
+ /*mainheader*/
+ #mainheader {
+    background: url(/assets/img/img-perfil-3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: left center;
+    height: 100vh;
+    color: #fff;
+ }
+ /*navbar*/
+ .navbar {
+    height: 100px;
+ }
+ .navbar .logo {
+    font-size: x-large;
+    text-transform: uppercase;
+    font-weight: 800;
+ }
+.navbar a {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 400;
+ }
+ .navbar a:hover {
+    color: aqua;
+ }
+ .navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+ }
+
+ .navbar ul {
+    display: flex;
+ }
+ .navbar ul li {
+    margin-left: 30px;
+ }
+/*showcase*/
+ .showcase h1 {
+    font-size: 38px;
+    font-weight: 400;
+    line-height: 1.2;
+    text-transform: capitalize;
+ }
+ .showcase-box {
+    width: 55%;
+    float: right;
+    padding-top: 30%;
+ }
+
+ /*portafolio*/
+
+ #portafolio {
+    padding: 50px 0;
+    text-align: center;
+ }
+ .portafolio-row {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(0, 255, 255, 0.578);
+    border-radius: 5px;
+ }
+ .portafolio-row-box {
+    flex:1;
+    border: 1px solid #000;
+    margin: 20px 10px;
+ }
+
+ .portafolio-row-box h4 {
+    padding-top: 16px;
+ }
+ .portafolio-row-box p {
+    padding: 0 20px 10px 10px;
+ }
+
+ /*contacto*/
+ #contacto {
+    padding: 50px 0;
+ }
+ #contacto h2,
+ #contacto p {
+    text-align: center;
+ }
+ #contacto p {
+    padding-bottom: 40px;
+ }
+ .contacto-box {
+    border: 1px solid turquoise;
+    background-color: rgba(0, 255, 255, 0.556);
+    padding: 50px 60px;
+    width: 70%;
+    margin: 0 auto;
+    border-radius: 5px;
+ }
+ .margin-box h4 {
+    font-weight: 600;
+    padding-bottom: 20px;
+ }
+ form .form-group { 
+    margin-bottom: 16px;
+ }
+ form .form-control {
+    display: block;
+    width: 100%;
+    padding: 7px 12px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: aquamarine;
+    border: 1px solid #000;
+    border-radius: 4px;
+ }
+ .form-row {
+    display: flex;
+ }
+ .form-row input:first-child {
+    margin-right: 10px;
+ }
+ /*footer*/
+ #mainfooter {
+    text-align: center;
+    padding: 30px;
+ }
