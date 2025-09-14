@@ -66,6 +66,19 @@
     display: block;
     margin: 0 auto;
  }
+ .btn-info {
+   background: rgba(7, 161, 7, 0.456);
+   border: 1px solid skyblue;
+   color: black;
+   display: block;
+   margin: 0 auto;
+   font-size: 10px;
+   width: 120px;
+ }
+ .btn-info:hover {
+   background: #fff;
+   border:  1px solid skyblue;
+ }
  .btn-light:hover {
     background: #fff;
     border: 1px solid skyblue;
@@ -195,4 +208,5 @@
  #mainfooter {
     text-align: center;
     padding: 30px;
+    font-size: 10px;
  }
